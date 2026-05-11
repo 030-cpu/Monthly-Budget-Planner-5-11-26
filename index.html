@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Monthly Budget Planner </title>
+    <link rel="stylesheet" href="styles.css"/>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h2> Monthly Budget Planner</h2>
+        <!-- Monthly Income -->
+        <div>
+            <h3> Monthly Income</h3>
+            <input type="number" id="salaryInput" placeholder="Enter Salary" />
+            <button onclick="addSalary()"> Add salary</button>
+        </div>
+
+    <!-- expenses-->
+    <div class="input-group">
+        <h3> Monthly Expenses</h3>
+        <!-- add rent and utilities -->
+        <div class="expense-category">
+        <h4> housing</h4>
+        <input type="number" id="rentInput" placeholder="rent/mortgage">
+        <button onclick="addRent()"> Add Rent</button>
+        <br>
+        <input type="number" id="utilitiesInput" placeholder="utilities">
+        <button onclick="addUtilities()"> Add Utilities</button>
+    </div>
+
+    <div class="expense-category">
+        <h4> Daily Living</h4>
+        <input type="number" id="groceriesInput" placeholder="Groceries">
+        <button onclick="addGroceries()"> Add Groceries </button>
+        <br>
+        <input type="number" id="transportInput" placeholder="Transportation">
+        <button onclick="addTransport()"> Add Transport </button>
+
+        <div class="expenses-category">
+            <h4> Other Expenses </h4>
+            <input type="number" id="entertainment" placeholder="Entertainment">
+            <button onclick="addEntertainment()"> Add Entertainment </button>
+            <br>
+
+        </div>
+    </div>
+
+    <!-- Summary of Monthly income including expenses-->
+     <div class="summary">
+        <h3> Monthly Summary </h3>
+        <p> Total Income: $<span id="totalIncome">0</span></p>
+        <p> Monthly Rent :$<span id="rentExpenses">0</span></p>
+        <p> Monthly Utilities :$<span id="utilitiesExpenses">0</span></p>
+        <p> Monthly Groceries :$<span id="groceriesExpenses">0</span></p>
+
+     </div>
+
+     <div class="yearly-summary">
+        <h3> Yearly Projections</h3>
+        <p> Yearly Income: $<span id="yearlyIncome">0</span></p>
+        <p> Yearly Rent :$<span id="yearlyRent">0</span></p>
+        <p> Yearly Utility Expenses :$<span id="yearlyUtilities">0</span></p>
+        <p> Yearly Utility Expenses :$<span id="yearlyGroceries">0</span></p>
+     </div>
+    </div>
+</body>
+</html>
